@@ -1,8 +1,8 @@
-# vue_vite起手專案
+# vue_vite 起手專案
 
 ## Version
 
-- **Node.js** v20.9.0
+- **Node.js** v22.24.0
 - **yarn** v1.22.18
 - **vue** v3.2.25
 
