@@ -15,7 +15,7 @@ export default defineConfig(({ mode }) => {
         template: { transformAssetUrls },
       }),
       quasar({
-        sassVariables: "src/quasar-variables.sass",
+        sassVariables: resolve(__dirname, "src/quasar-variables.sass"),
       }),
       eslintPlugin({
         cache: false,
